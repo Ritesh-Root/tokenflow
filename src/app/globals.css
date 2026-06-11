@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+/* Tabular figures keep the big display numerals from jittering as they change. */
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
